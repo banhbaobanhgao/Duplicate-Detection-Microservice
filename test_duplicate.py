@@ -2,7 +2,7 @@
 import requests
 import json
 
-BASE_URL = "http://localhost:5003"
+BASE_URL = "http://localhost:5004"
 
 EXISTING_RECORDS = [
     {"id": 1, "name": "Santal 33", "brand": "Le Labo"},

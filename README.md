@@ -27,7 +27,7 @@ python3 duplicate_service.py
 
 The microservice runs at:
 
-http://localhost:5003
+http://localhost:5004
 
 ## Communication Contract
 
@@ -82,7 +82,7 @@ request_body = {
 }
 
 response = requests.post(
-    "http://localhost:5003/check-duplicates",
+    "http://localhost:5004/check-duplicates",
     json=request_body
 )
 ```
@@ -190,7 +190,7 @@ request_body = {
 }
 
 response = requests.post(
-    "http://localhost:5003/check-duplicates",
+    "http://localhost:5004/check-duplicates",
     json=request_body
 )
 
